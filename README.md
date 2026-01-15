@@ -1,0 +1,2 @@
+# READAI
+A simple, distraction-free PDF reader with a built-in dictionary. Everything you need to understand what you read, without feeling overwhelmed. More powerful features coming soon, inshallah.
